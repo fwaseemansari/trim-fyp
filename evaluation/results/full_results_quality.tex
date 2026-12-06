@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\caption{Answer quality on the SQuAD v2 validation set (all answerable questions) after prompt compression at three levels. $\Delta$F1 is compression minus baseline on the same questions (paired bootstrap 95\% CI; paired $t$-test, Holm-adjusted).}
+\label{tab:squad-quality}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrcc}
+\toprule
+Configuration & $n$ & EM & F1 & $\Delta$F1 & 95\% CI & $p$ (Holm) \\
+\midrule
+No compression (baseline) & 5928 & 0.670 & 0.823 & -- & -- & -- \\
+TF-IDF, 0.3 & 5928 & 0.625 & 0.766 & $-0.058$ & $[-0.066,\ -0.049]$ & $<$0.001 \\
+TF-IDF, 0.5 & 5928 & 0.644 & 0.780 & $-0.043$ & $[-0.051,\ -0.035]$ & $<$0.001 \\
+TF-IDF, 0.7 & 5928 & 0.654 & 0.798 & $-0.026$ & $[-0.033,\ -0.018]$ & $<$0.001 \\
+\midrule
+Bi-encoder, 0.3 & 5928 & 0.636 & 0.776 & $-0.048$ & $[-0.056,\ -0.040]$ & $<$0.001 \\
+Bi-encoder, 0.5 & 5928 & 0.644 & 0.788 & $-0.036$ & $[-0.043,\ -0.028]$ & $<$0.001 \\
+Bi-encoder, 0.7 & 5928 & 0.664 & 0.804 & $-0.019$ & $[-0.026,\ -0.012]$ & $<$0.001 \\
+\midrule
+Cross-encoder, 0.3 & 5928 & 0.673 & 0.817 & $-0.006$ & $[-0.013,\ +0.001]$ & 0.255 \\
+Cross-encoder, 0.5 & 5928 & 0.674 & 0.820 & $-0.004$ & $[-0.010,\ +0.003]$ & 0.572 \\
+Cross-encoder, 0.7 & 5928 & 0.677 & 0.821 & $-0.003$ & $[-0.009,\ +0.004]$ & 0.572 \\
+\bottomrule
+\end{tabular}}
+\end{table}

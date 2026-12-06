@@ -9,7 +9,10 @@ load_dotenv(override=True)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 GROQ_MODEL = "openai/gpt-oss-20b"
-OPENAI_MODEL = "gpt-4o-mini"
+OPENAI_MODEL = "gpt-6-luna"
+# gpt-6-luna reasons by default (medium effort), which bills hidden output tokens and
+# adds latency. "none" turns that off: a SQuAD answer is a few output tokens.
+OPENAI_REASONING_EFFORT = "none"
 
 
 @dataclass

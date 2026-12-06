@@ -31,6 +31,7 @@ from token_analysis.pricing import estimate_cost
 # --- Config: model name -> which tokenizer family it belongs to ---
 OPENAI_MODELS = {
     "gpt-4o-mini": "gpt-4o-mini",
+    "gpt-6-luna": "gpt-6-luna",  # tokenizer unknown: falls back to o200k_base (approximate)
     "gpt-4o": "gpt-4o",
 }
 
