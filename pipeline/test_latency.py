@@ -29,7 +29,7 @@ SAMPLE_PROMPTS = [
 ]
 
 BACKENDS = ["groq"]  # add "openai" back once an OpenAI key with credits is set
-MODEL_BY_BACKEND = {"groq": "openai/gpt-oss-20b", "openai": "gpt-4o-mini"}
+MODEL_BY_BACKEND = {"groq": "openai/gpt-oss-20b", "openai": "gpt-6-luna"}
 
 
 def run_latency_baseline() -> list[dict]:

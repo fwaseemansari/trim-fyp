@@ -174,6 +174,7 @@ class OpenAIBackend(LLMBackend):
     def _call(self, prompt: str) -> str:
         response = self.client.chat.completions.create(
             model=config.OPENAI_MODEL,
+            reasoning_effort=config.OPENAI_REASONING_EFFORT,
             messages=[{"role": "user", "content": prompt}],
         )
         return response.choices[0].message.content

@@ -47,7 +47,7 @@ def run_experiment(
 
     model = model_for_backend(backend)
     analyzer = TokenAnalyzer(
-        log_path=f"evaluation/logs/experiment_{compression_method}_{compression_scorer}_{compression_level}.csv"
+        log_path=f"evaluation/logs/experiment_{'' if backend == 'groq' else backend + '_'}{compression_method}_{compression_scorer}_{compression_level}.csv"
     )
 
     done, existing_fields = _load_done(out_path) if resume else (set(), None)
