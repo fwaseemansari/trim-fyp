@@ -10,6 +10,10 @@ Sources (checked Sep 2026):
 # USD per 1,000 tokens. (input, output) - most providers charge
 # differently for prompt tokens vs. generated tokens.
 PRICING = {
+    "gpt-6-luna": {
+        "input_per_1k": 0.0001,
+        "output_per_1k": 0.0005,
+    },
     "gpt-4o-mini": {
         "input_per_1k": 0.00015,
         "output_per_1k": 0.0006,

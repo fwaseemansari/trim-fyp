@@ -1,0 +1,7 @@
+method,n,em,f1,token_reduction_pct,cost_per_question_usd,cost_vs_baseline_x,section,comparison,delta_f1,ci_lo,ci_hi,p
+No compression,500,0.574,0.80887,0.0,2e-05,1.0,methods,,,,,
+Selective,500,0.584,0.79233,47.13774,2e-05,0.64965,methods,,,,,
+Rewrite,500,0.576,0.78546,45.08326,7e-05,3.05577,methods,,,,,
+,500,,,,,,paired_tests,Rewrite - Selective,-0.00687,-0.02379,0.00997,0.42421
+,500,,,,,,paired_tests,Rewrite - No compression,-0.0234,-0.045,-0.0026,0.03089
+,500,,,,,,paired_tests,Selective - No compression,-0.01654,-0.03615,0.00196,0.0946

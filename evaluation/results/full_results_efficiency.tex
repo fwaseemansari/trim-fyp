@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\caption{Compression efficiency on the SQuAD v2 validation set. Answer retained is the share of questions whose gold answer is still present in the compressed context. Cost is the end-to-end cost per question relative to the uncompressed baseline.}
+\label{tab:squad-efficiency}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Configuration & Token reduction (\%) & Answer retained (\%) & Tokens (orig.\ $\to$ comp.) & Cost reduction (\%) & Latency (ms) \\
+\midrule
+TF-IDF, 0.3 & 53.4 & 87.7 & 166 $\to$ 70 & 43.3 & 1464 \\
+TF-IDF, 0.5 & 47.4 & 89.9 & 166 $\to$ 83 & 37.1 & 2678 \\
+TF-IDF, 0.7 & 35.7 & 93.3 & 166 $\to$ 106 & 27.0 & 2827 \\
+\midrule
+Bi-encoder, 0.3 & 53.5 & 89.2 & 166 $\to$ 70 & 43.3 & 1251 \\
+Bi-encoder, 0.5 & 47.6 & 91.4 & 166 $\to$ 83 & 37.1 & 1682 \\
+Bi-encoder, 0.7 & 35.9 & 94.5 & 166 $\to$ 106 & 27.1 & 1354 \\
+\midrule
+Cross-encoder, 0.3 & 52.8 & 95.2 & 166 $\to$ 71 & 42.7 & 1744 \\
+Cross-encoder, 0.5 & 47.1 & 96.2 & 166 $\to$ 84 & 36.8 & 1673 \\
+Cross-encoder, 0.7 & 35.6 & 97.5 & 166 $\to$ 106 & 26.9 & 3273 \\
+\midrule
+Baseline latency (no compression) & -- & -- & -- & -- & 1470 \\
+\bottomrule
+\end{tabular}}
+\end{table}

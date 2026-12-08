@@ -1,4 +1,6 @@
-"""CNN/DailyMail LLM runs using the OpenAI backend (gpt-4o-mini).
+"""CNN/DailyMail LLM runs using the OpenAI backend. The model comes from pipeline/config.py
+(OPENAI_MODEL, set to gpt-6-luna with reasoning off by apply_openai_patch.py); every teammate must
+have that patch applied, so all three parts use the same model.
 
 Single-person use:
     python run_cnn_full_llm_openai.py                   # all 9 experiments, full dataset
@@ -42,10 +44,10 @@ R = "evaluation/results"
 SAMPLE = os.environ.get("CNN_SAMPLE_FILE", "data/cnn_full.json")
 SUFFIX = os.environ.get("CNN_OUT_SUFFIX", "")
 BACKEND = "openai"
-# See the big caveat in the module docstring above before trusting this
-# value if you're sharing one OpenAI key with teammates running at the
-# same time. Check platform.openai.com/settings/organization/limits.
-DELAY = 0.5
+# Seconds to wait between calls. One call takes ~2 s anyway, and the OpenAI limits for this model
+# (thousands of requests per minute) are far above three people at ~30 requests/minute each, so
+# a long delay only slows everything down. Override without editing: $env:CNN_DELAY = "0.5"
+DELAY = float(os.environ.get("CNN_DELAY", "0.2"))
 
 ALL_EXPERIMENTS = [
     ("none", "No compression", dict(compression_method="none")),
