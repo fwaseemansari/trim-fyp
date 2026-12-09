@@ -18,4 +18,5 @@ export const api = {
   tokenize: (text, model) => post('/api/tokenize', { text, model }),
   compress: (payload) => post('/api/compress', payload),
   context: (payload) => post('/api/context', payload),
+  compare: (payload) => post('/api/compare', payload),
 }

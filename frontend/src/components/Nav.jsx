@@ -20,6 +20,7 @@ export default function Nav() {
           <a href="#architecture">Architecture</a>
           <a href="#demo">Compress</a>
           <a href="#context">Context</a>
+          <a href="#compare">With vs Without</a>
           <a href="#results">Results</a>
         </div>
         {up === null && <span className="badge-live off">checking API…</span>}

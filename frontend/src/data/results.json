@@ -1,0 +1,602 @@
+{
+ "generated": "2026-12-08",
+ "squad": {
+  "groq": {
+   "baseline": {
+    "n": 5928,
+    "f1": 0.8233,
+    "em": 0.6697
+   },
+   "rows": [
+    {
+     "name": "TF-IDF",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.7656,
+     "delta": -0.0577,
+     "ci_lo": -0.0663,
+     "ci_hi": -0.0491,
+     "p_adj": 0.0,
+     "token_reduction": 53.4
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.7804,
+     "delta": -0.0429,
+     "ci_lo": -0.0509,
+     "ci_hi": -0.0349,
+     "p_adj": 0.0,
+     "token_reduction": 47.4
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.7975,
+     "delta": -0.0258,
+     "ci_lo": -0.0333,
+     "ci_hi": -0.0183,
+     "p_adj": 0.0,
+     "token_reduction": 35.7
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.7755,
+     "delta": -0.0478,
+     "ci_lo": -0.0558,
+     "ci_hi": -0.0397,
+     "p_adj": 0.0,
+     "token_reduction": 53.5
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.7878,
+     "delta": -0.0355,
+     "ci_lo": -0.0433,
+     "ci_hi": -0.028,
+     "p_adj": 0.0,
+     "token_reduction": 47.6
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.8041,
+     "delta": -0.0192,
+     "ci_lo": -0.026,
+     "ci_hi": -0.0121,
+     "p_adj": 0.0,
+     "token_reduction": 35.9
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.817,
+     "delta": -0.0063,
+     "ci_lo": -0.0134,
+     "ci_hi": 0.0009,
+     "p_adj": 0.2546,
+     "token_reduction": 52.8
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.8197,
+     "delta": -0.0036,
+     "ci_lo": -0.0103,
+     "ci_hi": 0.003,
+     "p_adj": 0.5716,
+     "token_reduction": 47.1
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.8206,
+     "delta": -0.0027,
+     "ci_lo": -0.0091,
+     "ci_hi": 0.0038,
+     "p_adj": 0.5716,
+     "token_reduction": 35.6
+    }
+   ]
+  },
+  "openai": {
+   "baseline": {
+    "n": 5928,
+    "f1": 0.8059,
+    "em": 0.5835
+   },
+   "rows": [
+    {
+     "name": "TF-IDF",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.7486,
+     "delta": -0.0572,
+     "ci_lo": -0.0649,
+     "ci_hi": -0.0496,
+     "p_adj": 0.0,
+     "token_reduction": 53.4
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.7595,
+     "delta": -0.0464,
+     "ci_lo": -0.0536,
+     "ci_hi": -0.0391,
+     "p_adj": 0.0,
+     "token_reduction": 47.4
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.7758,
+     "delta": -0.0301,
+     "ci_lo": -0.0365,
+     "ci_hi": -0.0238,
+     "p_adj": 0.0,
+     "token_reduction": 35.7
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.7593,
+     "delta": -0.0465,
+     "ci_lo": -0.0539,
+     "ci_hi": -0.039,
+     "p_adj": 0.0,
+     "token_reduction": 53.5
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.7696,
+     "delta": -0.0363,
+     "ci_lo": -0.0434,
+     "ci_hi": -0.0295,
+     "p_adj": 0.0,
+     "token_reduction": 47.6
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.7843,
+     "delta": -0.0216,
+     "ci_lo": -0.0278,
+     "ci_hi": -0.0153,
+     "p_adj": 0.0,
+     "token_reduction": 35.9
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.3,
+     "n": 5928,
+     "f1": 0.7993,
+     "delta": -0.0066,
+     "ci_lo": -0.0125,
+     "ci_hi": -0.0005,
+     "p_adj": 0.0895,
+     "token_reduction": 52.8
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.5,
+     "n": 5928,
+     "f1": 0.7994,
+     "delta": -0.0065,
+     "ci_lo": -0.0123,
+     "ci_hi": -0.0006,
+     "p_adj": 0.0895,
+     "token_reduction": 47.1
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.7,
+     "n": 5928,
+     "f1": 0.8053,
+     "delta": -0.0006,
+     "ci_lo": -0.006,
+     "ci_hi": 0.0047,
+     "p_adj": 0.8214,
+     "token_reduction": 35.6
+    }
+   ]
+  }
+ },
+ "cnn_e2e": {
+  "groq": {
+   "baseline": {
+    "n": 13368,
+    "rougeL": 0.226
+   },
+   "rows": [
+    {
+     "name": "Lead-N",
+     "level": 0.3,
+     "n": 13368,
+     "rougeL": 0.2408,
+     "base": 0.226,
+     "delta": 0.0149,
+     "ci_lo": 0.0136,
+     "ci_hi": 0.0161,
+     "p": 0.0,
+     "token_reduction": 72.7
+    },
+    {
+     "name": "Lead-N",
+     "level": 0.5,
+     "n": 13368,
+     "rougeL": 0.2366,
+     "base": 0.226,
+     "delta": 0.0107,
+     "ci_lo": 0.0096,
+     "ci_hi": 0.0117,
+     "p": 0.0,
+     "token_reduction": 52.8
+    },
+    {
+     "name": "Lead-N",
+     "level": 0.7,
+     "n": 13368,
+     "rougeL": 0.2326,
+     "base": 0.226,
+     "delta": 0.0066,
+     "ci_lo": 0.0056,
+     "ci_hi": 0.0076,
+     "p": 0.0,
+     "token_reduction": 32.9
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.7,
+     "n": 13368,
+     "rougeL": 0.2174,
+     "base": 0.226,
+     "delta": -0.0085,
+     "ci_lo": -0.0096,
+     "ci_hi": -0.0075,
+     "p": 0.0,
+     "token_reduction": 31.1
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.5,
+     "n": 11157,
+     "rougeL": 0.2071,
+     "base": 0.2262,
+     "delta": -0.0191,
+     "ci_lo": -0.0204,
+     "ci_hi": -0.0178,
+     "p": 0.0,
+     "token_reduction": 51.1
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.5,
+     "n": 13368,
+     "rougeL": 0.2068,
+     "base": 0.226,
+     "delta": -0.0192,
+     "ci_lo": -0.0203,
+     "ci_hi": -0.018,
+     "p": 0.0,
+     "token_reduction": 51.1
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.5,
+     "n": 2007,
+     "rougeL": 0.1775,
+     "base": 0.2092,
+     "delta": -0.0318,
+     "ci_lo": -0.0349,
+     "ci_hi": -0.0286,
+     "p": 0.0,
+     "token_reduction": 51.3
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.3,
+     "n": 13368,
+     "rougeL": 0.1899,
+     "base": 0.226,
+     "delta": -0.036,
+     "ci_lo": -0.0374,
+     "ci_hi": -0.0347,
+     "p": 0.0,
+     "token_reduction": 71.0
+    }
+   ]
+  },
+  "openai": {
+   "baseline": {
+    "n": 13368,
+    "rougeL": 0.2302
+   },
+   "rows": [
+    {
+     "name": "Lead-N",
+     "level": 0.3,
+     "n": 11938,
+     "rougeL": 0.2433,
+     "base": 0.23,
+     "delta": 0.0133,
+     "ci_lo": 0.012,
+     "ci_hi": 0.0145,
+     "p": 0.0,
+     "token_reduction": 72.8
+    },
+    {
+     "name": "Lead-N",
+     "level": 0.5,
+     "n": 11835,
+     "rougeL": 0.241,
+     "base": 0.23,
+     "delta": 0.011,
+     "ci_lo": 0.0099,
+     "ci_hi": 0.0121,
+     "p": 0.0,
+     "token_reduction": 52.9
+    },
+    {
+     "name": "Lead-N",
+     "level": 0.7,
+     "n": 11850,
+     "rougeL": 0.2365,
+     "base": 0.23,
+     "delta": 0.0065,
+     "ci_lo": 0.0055,
+     "ci_hi": 0.0075,
+     "p": 0.0,
+     "token_reduction": 32.9
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.7,
+     "n": 10873,
+     "rougeL": 0.2222,
+     "base": 0.2298,
+     "delta": -0.0076,
+     "ci_lo": -0.0087,
+     "ci_hi": -0.0065,
+     "p": 0.0,
+     "token_reduction": 31.2
+    },
+    {
+     "name": "TF-IDF",
+     "level": 0.5,
+     "n": 11796,
+     "rougeL": 0.2135,
+     "base": 0.23,
+     "delta": -0.0164,
+     "ci_lo": -0.0176,
+     "ci_hi": -0.0152,
+     "p": 0.0,
+     "token_reduction": 51.1
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.5,
+     "n": 13368,
+     "rougeL": 0.2129,
+     "base": 0.2302,
+     "delta": -0.0174,
+     "ci_lo": -0.0185,
+     "ci_hi": -0.0162,
+     "p": 0.0,
+     "token_reduction": 51.1
+    },
+    {
+     "name": "Bi-encoder",
+     "level": 0.5,
+     "n": 11002,
+     "rougeL": 0.1991,
+     "base": 0.2299,
+     "delta": -0.0308,
+     "ci_lo": -0.0321,
+     "ci_hi": -0.0295,
+     "p": 0.0,
+     "token_reduction": 51.3
+    },
+    {
+     "name": "Cross-encoder",
+     "level": 0.3,
+     "n": 11010,
+     "rougeL": 0.1966,
+     "base": 0.2299,
+     "delta": -0.0333,
+     "ci_lo": -0.0348,
+     "ci_hi": -0.0319,
+     "p": 0.0,
+     "token_reduction": 71.0
+    }
+   ]
+  }
+ },
+ "cnn_encoder": [
+  {
+   "name": "Full text",
+   "level": 1.0,
+   "n": 13368,
+   "token_reduction": 0.0,
+   "rougeL_recall": 0.659
+  },
+  {
+   "name": "Lead-N",
+   "level": 0.3,
+   "n": 13368,
+   "token_reduction": 72.7,
+   "rougeL_recall": 0.461
+  },
+  {
+   "name": "Lead-N",
+   "level": 0.5,
+   "n": 13368,
+   "token_reduction": 52.8,
+   "rougeL_recall": 0.552
+  },
+  {
+   "name": "Lead-N",
+   "level": 0.7,
+   "n": 13368,
+   "token_reduction": 32.9,
+   "rougeL_recall": 0.605
+  },
+  {
+   "name": "TF-IDF",
+   "level": 0.3,
+   "n": 13368,
+   "token_reduction": 71.1,
+   "rougeL_recall": 0.353
+  },
+  {
+   "name": "TF-IDF",
+   "level": 0.5,
+   "n": 13368,
+   "token_reduction": 51.1,
+   "rougeL_recall": 0.469
+  },
+  {
+   "name": "TF-IDF",
+   "level": 0.7,
+   "n": 13368,
+   "token_reduction": 31.2,
+   "rougeL_recall": 0.558
+  },
+  {
+   "name": "Bi-encoder",
+   "level": 0.3,
+   "n": 13368,
+   "token_reduction": 71.2,
+   "rougeL_recall": 0.317
+  },
+  {
+   "name": "Bi-encoder",
+   "level": 0.5,
+   "n": 13368,
+   "token_reduction": 51.3,
+   "rougeL_recall": 0.432
+  },
+  {
+   "name": "Bi-encoder",
+   "level": 0.7,
+   "n": 13368,
+   "token_reduction": 31.5,
+   "rougeL_recall": 0.528
+  },
+  {
+   "name": "Cross-encoder",
+   "level": 0.3,
+   "n": 13368,
+   "token_reduction": 71.0,
+   "rougeL_recall": 0.353
+  },
+  {
+   "name": "Cross-encoder",
+   "level": 0.5,
+   "n": 13368,
+   "token_reduction": 51.1,
+   "rougeL_recall": 0.469
+  },
+  {
+   "name": "Cross-encoder",
+   "level": 0.7,
+   "n": 13368,
+   "token_reduction": 31.1,
+   "rougeL_recall": 0.558
+  }
+ ],
+ "locomo": {
+  "groq": [
+   {
+    "strategy": "Full history",
+    "n": 1542,
+    "f1": 0.4183,
+    "em": 0.2185,
+    "answer_in_response": 0.2503,
+    "tokens": 17841,
+    "cost": 2.0653
+   },
+   {
+    "strategy": "Relevance-aware",
+    "n": 1542,
+    "f1": 0.3051,
+    "em": 0.1732,
+    "answer_in_response": 0.1933,
+    "tokens": 481,
+    "cost": 0.057
+   },
+   {
+    "strategy": "Hybrid",
+    "n": 1542,
+    "f1": 0.1449,
+    "em": 0.0856,
+    "answer_in_response": 0.0966,
+    "tokens": 466,
+    "cost": 0.0551
+   },
+   {
+    "strategy": "Sliding window",
+    "n": 1542,
+    "f1": 0.0395,
+    "em": 0.0195,
+    "answer_in_response": 0.022,
+    "tokens": 334,
+    "cost": 0.0396
+   }
+  ],
+  "openai": [
+   {
+    "strategy": "Full history",
+    "n": 1542,
+    "f1": 0.4802,
+    "em": 0.2354,
+    "answer_in_response": 0.3346,
+    "tokens": 17843,
+    "cost": 4.1322
+   },
+   {
+    "strategy": "Relevance-aware",
+    "n": 1542,
+    "f1": 0.3207,
+    "em": 0.1732,
+    "answer_in_response": 0.2185,
+    "tokens": 484,
+    "cost": 0.1168
+   },
+   {
+    "strategy": "Hybrid",
+    "n": 1542,
+    "f1": 0.1634,
+    "em": 0.0875,
+    "answer_in_response": 0.1089,
+    "tokens": 472,
+    "cost": 0.1157
+   },
+   {
+    "strategy": "Sliding window",
+    "n": 1542,
+    "f1": 0.0541,
+    "em": 0.0143,
+    "answer_in_response": 0.0246,
+    "tokens": 342,
+    "cost": 0.0867
+   }
+  ]
+ }
+}
