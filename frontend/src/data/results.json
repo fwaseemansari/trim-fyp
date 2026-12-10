@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "squad": {
   "groq": {
    "baseline": {
@@ -276,12 +276,12 @@
     {
      "name": "TF-IDF",
      "level": 0.5,
-     "n": 11157,
-     "rougeL": 0.2071,
-     "base": 0.2262,
+     "n": 13368,
+     "rougeL": 0.2069,
+     "base": 0.226,
      "delta": -0.0191,
-     "ci_lo": -0.0204,
-     "ci_hi": -0.0178,
+     "ci_lo": -0.0203,
+     "ci_hi": -0.0179,
      "p": 0.0,
      "token_reduction": 51.1
     },
@@ -300,12 +300,12 @@
     {
      "name": "Bi-encoder",
      "level": 0.5,
-     "n": 2007,
-     "rougeL": 0.1775,
-     "base": 0.2092,
-     "delta": -0.0318,
-     "ci_lo": -0.0349,
-     "ci_hi": -0.0286,
+     "n": 13368,
+     "rougeL": 0.1922,
+     "base": 0.226,
+     "delta": -0.0338,
+     "ci_lo": -0.035,
+     "ci_hi": -0.0326,
      "p": 0.0,
      "token_reduction": 51.3
     },
